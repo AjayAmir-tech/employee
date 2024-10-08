@@ -19,7 +19,7 @@ import com.emp.repository.EmployeeRepository;
 @RestController
 @CrossOrigin("*")
 //@CrossOrigin("http://localhost:4200")
-@RequestMapping(value="/oneEmployee")
+@RequestMapping(value="/oneEmp")
 public class EmployeeController {
 	
 	@Autowired
